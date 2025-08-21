@@ -1,0 +1,35 @@
+h1,h2,h3{
+     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  }   
+ 
+     h1 {
+    color: red;   
+    font-size: 50px;   
+    text-transform:uppercase; 
+    font-style: italic;
+} 
+
+p{   
+    font-style: normal;  
+}    
+h2{
+    color: blue;   
+    font-size:50px;   
+}   
+h3{
+    color: brown; 
+    font-size: 30px; 
+    text-transform: uppercase;      
+    }
+       
+    body{
+        text-align: center;   
+    }
+  
+.yes{
+    color: skyblue;
+}   
+.boy{
+    color: skyblue;}  
+
+    
